@@ -1,0 +1,28 @@
+# === Core ===
+pandas>=1.5
+numpy>=1.24
+scikit-learn>=1.2
+joblib>=1.2
+
+# === Text processing ===
+beautifulsoup4>=4.12
+lxml>=4.9
+nltk>=3.8
+spacy>=3.5
+
+# === Optional ML improvements ===
+xgboost>=1.7
+imbalanced-learn>=0.10  # for SMOTE, optional
+
+# === Visualization & UI ===
+matplotlib>=3.6
+seaborn>=0.12
+streamlit>=1.20  
+
+# === Deployment (API) ===
+fastapi>=0.110
+uvicorn>=0.30
+requests>=2.31
+
+# === Utilities ===
+tldextract>=3.4

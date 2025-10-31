@@ -1,0 +1,40 @@
+# -------------------------
+# Python cache & compiled
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# -------------------------
+# Virtual environments
+# -------------------------
+venv/
+sec-env/
+
+# -------------------------
+# Data files
+# -------------------------
+data/
+data_backup/
+old_data/
+
+# -------------------------
+# Models & results (large files)
+# -------------------------
+results/
+old_results/
+models/old_models/
+
+# -------------------------
+# Scripts archive / temporary
+# -------------------------
+scripts/archive/
+old_scripts/
+archive/
+
+# -------------------------
+# OS files
+# -------------------------
+.DS_Store
+Thumbs.db
